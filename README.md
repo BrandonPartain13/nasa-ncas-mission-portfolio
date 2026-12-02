@@ -1,25 +1,5 @@
 # nasa-ncas-mission-portfolio
-Technical research, mission simulation deliverables, science communications plans, and eVTOL systems proposals from NASA Community College Aerospace Scholars (NCAS) Missions 1–3, including the NASA Ames Research Center capstone.
-nasa-ncas-portfolio/
-├── README.md
-├── assets/
-│   └── arise-mission-patch.png              # Rename ncas patch.jpg -> arise-mission-patch.png
-├── mission-1-discover/
-│   ├── B.Partain_ESDMD.pdf                  # Europa Clipper & ESDMD Aeronautics Engineering infographic
-│   ├── reflection-1-esdmd.pdf               # Commercial space partnerships & NASA spinoffs
-│   ├── reflection-2-smd-stmd.pdf            # Europa Clipper, VIPER & Perseverance comparative analysis
-│   └── reflection-3-armd.pdf                # RVLTP, QUESST X-59 & ARMD spinoffs
-├── mission-2-career-simulation/
-│   ├── annotated-bibliography-comms.pdf     # Science communications & STEM outreach research (Note: upload 1 copy, skip duplicate "-1")
-│   ├── project-arise-outreach-plan.docx     # Project A.R.I.S.E. community & college engagement plan
-│   └── day-4-progress-report.docx           # Team mission patch iteration & simulation milestone report
-└── mission-3-capstone-nasa-ames/
-    └── workforce-development-evtol.pdf      # eVTOL/AAM workforce analysis, Amentum DROPS & Sikorsky MATRIX proposal
-    # NASA Community College Aerospace Scholars (NCAS) — Mission Portfolio
 
-<p align="center">
-  <img src="assets/arise-mission-patch.png" alt="Project A.R.I.S.E. Mission Patch" width="240" />
-</p>
 
 ## Overview
 This repository documents my end-to-end technical research, mission simulation deliverables, science communications planning, and systems proposal work across **NASA Community College Aerospace Scholars (NCAS)**—spanning **Mission 1: Discover**, **Mission 2: Explore (Career Simulation)**, and the **Mission 3 On-Site Capstone at NASA Ames Research Center** (Moffett Field, CA).
